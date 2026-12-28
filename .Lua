@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://vxezestudio.online/api/scripts/script_UHR6lGQw0xJ1c/stream/init"))()
+loadstring(game:HttpGet("https://vxezestudio.online/api/scripts/script_aAUj8JyXCtcJw/stream/init"))()
